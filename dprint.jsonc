@@ -5,13 +5,11 @@
     "skipMagicTrailingComma": true
   },
   "typescript": {
-    "semiColons": "asi",
     "quoteStyle": "preferSingle",
     "jsx.quoteStyle": "preferDouble",
     "quoteProps": "asNeeded",
-    "commentLine.forceSpaceAfterSlashes": true,
     "singleBodyPosition": "sameLine",
-    "arrowFunction.useParentheses": "force"
+    "arrowFunction.useParentheses": "force",
   },
   "markup": {
     "formatComments": true,
